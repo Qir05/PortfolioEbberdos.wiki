@@ -18,8 +18,6 @@ flowchart TD
   H --> K[Closed Won / Deal Stage = Closed Won]
   K --> L[Webhook to Billing System / Policy Number + Revenue Field]
   L --> M[Update Deal: Policy Issued / Lifecycle Stage = Customer]
----
-
 [⬅ Back to Portfolio Home](Home)
 
 `
