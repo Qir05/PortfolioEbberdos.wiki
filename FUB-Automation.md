@@ -5,12 +5,12 @@ Here’s a Follow Up Boss-style workflow showing **stages, tags, and assignments
 
 ```mermaid
 flowchart TD
-  A[New Lead Imported<br/>via Zillow or Website] --> B[Assign Lead<br/>to Agent<br/>Based on Routing Rules]
-  B --> C[Apply Tags<br/>(Source, Status,<br/>Hot/Cold Lead)]
-  C --> D[Send Intro Email<br/>+ Text Message]
-  D --> E{Lead Responded<br/>within 24h?}
-  E -- Yes --> F[Update Stage = Engaged<br/>Create Task for Agent]
-  E -- No --> G[Add to Smart List<br/>Trigger Nurture Campaign]
-  F --> H[Appointment Booked<br/>Stage = Showing Scheduled]
-  H --> I[No Activity<br/>7 days → SLA Alert]
-  H --> J[Closed Won<br/>Tag = Converted Client]
+  A[New Lead Imported via Zillow or Website] --> B[Assign Lead to Agent (Routing Rules)]
+  B --> C[Apply Tags: Source, Status, Hot/Cold Lead]
+  C --> D[Send Intro Email + Text Message]
+  D --> E{Lead Responded within 24h?}
+  E -- Yes --> F[Update Stage = Engaged / Create Task for Agent]
+  E -- No --> G[Add to Smart List / Trigger Nurture Campaign]
+  F --> H[Appointment Booked / Stage = Showing Scheduled]
+  H --> I[No Activity after 7 days / SLA Alert]
+  H --> J[Closed Won / Tag = Converted Client]
