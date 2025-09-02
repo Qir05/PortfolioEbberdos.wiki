@@ -1,6 +1,3 @@
-Make (Integromat) Page → `Make-Automation`
-
-```markdown
 # Make (Integromat) Lead Flow – Enrich, Route, Sync
 ![Make](https://assets-global.website-files.com/61531b0c2ecb1e8f62372fd8/61795995edcbd831d82f5c15_make-logo.png)
 
