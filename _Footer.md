@@ -1,6 +1,6 @@
 # 🚀 Automation Portfolio – Eriq Berdos
 Prepared by **Eriq Berdos – CRM & Automation Specialist**  
-_Showcasing workflows, deal stage tagging, and automation expertise across leading CRM and integration platforms._
+_Showcasing workflows, deal stage tagging, and automation expertise across CRM and integration platforms._
 
 ---
 
@@ -34,7 +34,7 @@ _Showcasing workflows, deal stage tagging, and automation expertise across leadi
 
 ---
 
-## 🔄 n8n
+## 🧠 n8n
 ![n8n](https://n8n.io/n8n-logo.png)  
 [View n8n Workflows →](n8n-Automation)
 
@@ -43,3 +43,15 @@ _Showcasing workflows, deal stage tagging, and automation expertise across leadi
 ## 👻 PhantomBuster
 ![PhantomBuster](https://ph-files.imgix.net/5e42e29c-03d7-459b-9f02-6f5c96f8aa97.png)  
 [View PhantomBuster Automations →](PhantomBuster-Automation)
+
+---
+
+## ⚙ Zapier
+![Zapier](https://logos-download.com/wp-content/uploads/2016/09/Zapier_logo_logotype.png)  
+[View Zapier Workflow →](Zapier-Automation)
+
+---
+
+## 🗂 Trello (Social Calendar)
+![Trello](https://logos-world.net/wp-content/uploads/2021/02/Trello-Logo.png)  
+[View Trello Automation →](Trello-Automation)
