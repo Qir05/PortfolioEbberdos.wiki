@@ -1,5 +1,4 @@
-Welcome to the PortfolioEbberdos wiki!
-`# HubSpot Automation Workflow & Deal Stage Tagging
+# HubSpot Automation Workflow & Deal Stage Tagging
 ![HubSpot](https://companieslogo.com/img/orig/HUBS_BIG-ec071d56.png?t=1727689949)
 
 Here’s a HubSpot-style automation workflow tied to **fields** and **deal stages**.
@@ -18,6 +17,3 @@ flowchart TD
   H --> K[Closed Won / Deal Stage = Closed Won]
   K --> L[Webhook to Billing System / Policy Number + Revenue Field]
   L --> M[Update Deal: Policy Issued / Lifecycle Stage = Customer]
-[⬅ Back to Portfolio Home](Home)
-
-`
