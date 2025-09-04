@@ -1,9 +1,10 @@
 ## HubSpot Automation Workflow
 
+### Workflow Diagram
 ```mermaid
 flowchart TD
   A[Form Submission → Request a Quote]:::node --> A1{Consent Given?}
-  A1 -- No --> AX[Stop + log "No Consent"]:::warn
+  A1 -- No --> AX[Stop - No Consent]:::warn
   A1 -- Yes --> A2[Capture Hidden Fields<br/>utm_source / utm_campaign / gclid]:::node
   A2 --> A3{Duplicate? (email/phone)}:::decision
   A3 -- Yes --> A4[Update existing Contact/Deal<br/>Increment Touch Count]:::node
@@ -11,22 +12,22 @@ flowchart TD
 
   B --> C[Assign Owner by Region/Language<br/>Round-robin fallback]:::node
   B --> D[Send Thank-you Email + Booking Link<br/>(HubSpot Meetings/Calendly)]:::node
-  D --> D1[Set Email_Sent_Count +=1]:::mut
+  D --> D1[Set Email Sent Count +=1]:::mut
 
   D --> E{Opened/Clicked within 48h?}:::decision
   E -- Yes --> F[Lifecycle = MQL<br/>Lead Status = Engaged]:::good
   E -- No --> G[Re-engage: Email Variant + SMS/WhatsApp]:::node
-  G --> G1[Engagement_Score −= 5]:::mut
+  G --> G1[Engagement Score -5]:::mut
 
   F --> H[Meeting Booked<br/>Deal Stage = Meeting Scheduled]:::node
   H --> I[Pre-consult Pack: PDFs + Questionnaire<br/>Reminders: 48h, 24h, 3h]:::node
   I --> I1[Create Advisor Tasks<br/>Assign SLA Timer (7 days)]:::mut
   I1 --> I2{Activity within SLA?}:::decision
-  I2 -- No --> I3[Slack/Email Alert + Tag: SLA_Breach]:::warn
+  I2 -- No --> I3[Slack/Email Alert + Tag: SLA Breach]:::warn
   I2 -- Yes --> I4[Proceed]:::good
 
   H --> K[Deal Stage = Closed Won]:::good
-  K --> L[Webhook → Billing System<br/>Policy_Number & Revenue]:::node
+  K --> L[Webhook → Billing System<br/>Policy Number & Revenue]:::node
   L --> M[Update Deal: Policy Issued<br/>Lifecycle = Customer]:::good
 
   M --> N[Aftercare Workflow: Care Tips, Check-ins]:::node
